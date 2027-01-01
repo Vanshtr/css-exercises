@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Periodic Table</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Interactive guide</p>
+        <h1>Periodic Table</h1>
+      </div>
+      <label class="search-box" for="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35m1.35-5.15A6.5 6.5 0 1 1 5 5a6.5 6.5 0 0 1 13 0Z"/></svg>
+        <input id="search" type="search" placeholder="Search element..." autocomplete="off">
+      </label>
+    </header>
+
+    <section class="workspace">
+      <div class="table-panel">
+        <div class="filters" id="filters" aria-label="Filter elements"></div>
+        <div class="periodic-table" id="periodicTable" aria-label="Periodic table of elements"></div>
+      </div>
+
+      <aside class="detail-panel" id="detailPanel" aria-live="polite">
+        <div class="detail-empty">
+          <div class="atom-icon"><span></span></div>
+          <h2>Select an element</h2>
+          <p>Choose a tile to explore its atomic properties.</p>
+        </div>
+      </aside>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
